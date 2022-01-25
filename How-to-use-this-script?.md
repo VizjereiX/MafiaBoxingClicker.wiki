@@ -7,6 +7,12 @@ It is a script that may help you to play "boxing mini-game" inside H5 Mafia City
 3. Install requiremetns via `pip install -r requirements.txt`
 4. Do the config!
 
+# How to use?
+1. Run the script.
+2. Switch to browser and open mini-game.
+3. Press "a" key to start.
+4. Press "q" key to quit.
+
 # Config
 No real config editor yet or even config file - you had to do some work and hardcode pixel locations.
 Open `src/gameConfig.py` and change values to those which are correct fot your screen resolution
