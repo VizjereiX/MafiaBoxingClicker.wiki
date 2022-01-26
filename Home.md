@@ -13,6 +13,9 @@ It is a script that may help you to play "boxing mini-game" inside H5 Mafia City
 3. Press "a" key to start.
 4. Press "q" key to quit.
 
+# Video tutorial
+ [YouTube](https://www.youtube.com/watch?v=KWsxi53mZwk)
+
 # Config
 To find out what value should be in every field do a FULLSCREEN screenshot, open it in Paint or other image manipualtion software, move your mouse cursor over specific location and write down X and Y coordinates.
 You can also use `python config.py` to generate config for you:
