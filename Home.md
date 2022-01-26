@@ -14,44 +14,34 @@ It is a script that may help you to play "boxing mini-game" inside H5 Mafia City
 4. Press "q" key to quit.
 
 # Config
-No real config editor yet or even config file - you had to do some work and hardcode pixel locations.
-Open `src/gameConfig.py` and change values to those which are correct fot your screen resolution
 To find out what value should be in every field do a FULLSCREEN screenshot, open it in Paint or other image manipualtion software, move your mouse cursor over specific location and write down X and Y coordinates.
+You can also use `python config.py` to generate config for you:
+
+         1 - BOARD_LOCATION left top point
+         2 - BOARD_LOCATION right bottom point
+         3 - ATK_BTN_POS button firing attack
+         4 - TICKET_BTN_POS button where you need to click to consume ticket for 5 new attacks
+         5 - ROUND_BTN_POS where to click when roudn ends
+         6 - NEWGAME_BTN_POS where to click to start new game
+
+         0 - show screenshot with all locations marked
+         s - save config to file and quit
+         q - quit without saving
 
 ## Values to be defined before game start
 ### NEWGAME_BTN_POS
-```
-        if key == "NEWGAME_BTN_POS":
-            return (X1, Y1)
-```
 ![](https://github.com/VizjereiX/MafiaBoxingClicker/blob/main/resources/tutorial/NEWGAME_BTN_POS.jpg) 
 
 ## Values to be defined after game start
 ### BOARD_LOCATION
-```
-        if key == "BOARD_LOCATION":
-            return (X1, Y1, X2, Y2)
-```
 ![](https://github.com/VizjereiX/MafiaBoxingClicker/blob/main/resources/tutorial/BOARD_LOCATION.jpg) 
 
 ### ATK_BTN_POS
-```
-        if key == "ATK_BTN_POS":
-            return (X1, Y1)
-```
 ![](https://github.com/VizjereiX/MafiaBoxingClicker/blob/main/resources/tutorial/ATK_BTN_POS.jpg) 
 
 ### TICKET_BTN_POS
-```
-        if key == "TICKET_BTN_POS":
-            return (X1, Y1)
-```
 ![](https://github.com/VizjereiX/MafiaBoxingClicker/blob/main/resources/tutorial/TICKET_BTN_POS.jpg) 
 
 ### ROUND_BTN_POS
-```
-        if key == "ROUND_BTN_POS":
-            return (X1, Y1)
-```
 ![](https://github.com/VizjereiX/MafiaBoxingClicker/blob/main/resources/tutorial/ROUND_BTN_POS.jpg) 
 
