@@ -3,8 +3,8 @@ It is a script that may help you to play "boxing mini-game" inside H5 Mafia City
 
 # What to do first - installation
 1. Install Python3
-2. Download project
-3. Install requiremetns via `pip install -r requirements.txt`
+2. [Download project](https://github.com/VizjereiX/MafiaBoxingClicker/archive/refs/heads/main.zip)
+3. Install requirements via `pip install -r requirements.txt`
 4. Do the config!
 
 # How to use?
